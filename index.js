@@ -1,5 +1,5 @@
 function greet(name) {
-  return `Hello, ${name}! Welcome to CI/CD training.`;
+  return `Hello, ${name}! You are learning CI/CD.`;
 }
 
 console.log(greet("Developer"));
